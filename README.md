@@ -71,7 +71,7 @@ The project also includes technical documentation, MITRE ATT&CK mappings, valida
 
 ## 🎓 Certifications & Training
 
-* **Security Blue Team – SAL1:** Passed
+* **Try Hack Me – SAL1:** Passed
 * **Hack The Box – CPTS:** In progress
 * Practical detection engineering training and hands-on cybersecurity labs.
 
